@@ -1,0 +1,7 @@
+{
+    "base_url": "https://demoqa.com",
+    "browser": "chromium",
+    "headless": false,
+    "timeout": 30000,
+    "default_wait": 10
+}

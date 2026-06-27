@@ -1,0 +1,6 @@
+[32mINFO    [0m Automation:browser_fixture.py:21 Starting browser: chromium
+[32mINFO    [0m Automation:base_page.py:12 Navigating to: https://demoqa.com/login
+[32mINFO    [0m Automation:base_page.py:25 Filling 'testuser' in: input#userName
+[32mINFO    [0m Automation:base_page.py:25 Filling 'Test@123' in: input#password
+[32mINFO    [0m Automation:base_page.py:19 Clicking on: button#login
+[32mINFO    [0m Automation:browser_fixture.py:49 Closing browser

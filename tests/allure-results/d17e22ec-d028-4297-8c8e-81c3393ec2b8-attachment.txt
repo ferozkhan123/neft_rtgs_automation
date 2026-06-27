@@ -1,0 +1,3 @@
+[32mINFO    [0m Automation:browser_fixture.py:21 Starting browser: chromium
+[32mINFO    [0m Automation:base_page.py:12 Navigating to: https://demoqa.com/login
+[32mINFO    [0m Automation:browser_fixture.py:49 Closing browser
